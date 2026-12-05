@@ -3,7 +3,7 @@
 <img src="assets/logo.png" alt="NeuroPlant AI logo" width="120"/>
 
 # NeuroPlant AI
-### Industrial AI & Smart Factory Digital Twin Platform
+### Industrial AI & Smart Factory Digital Twin
 
 *Machine Monitoring · OEE Analytics · Predictive Maintenance · 3D Digital Twin · Production Optimisation · Energy and Quality Intelligence · GenAI Assistant*
 
@@ -24,7 +24,7 @@
 
 ## Overview
 
-NeuroPlant AI is a smart factory platform that monitors, predicts, optimises and explains the operations of a **simulated precision automotive drivetrain factory (NeuroPlant Pune)**. Machine telemetry arrives over **MQTT and OPC-UA**, is stored in time-series and relational databases, and feeds ten analytics layers covering OEE, predictive maintenance (Remaining Useful Life, RUL), digital twin simulation, production optimisation, energy, quality, sustainability and a natural-language GenAI assistant.
+NeuroPlant AI is a smart factory platform that monitors, predicts, optimises and explains the operations of a **simulated precision automotive drivetrain factory**. Machine telemetry arrives over **MQTT and OPC-UA**, is stored in time-series and relational databases, and feeds ten analytics layers covering OEE, predictive maintenance (Remaining Useful Life, RUL), digital twin simulation, production optimisation, energy, quality, sustainability and a natural-language GenAI assistant.
 
 | At a glance | |
 |---|---|
